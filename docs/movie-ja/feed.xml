@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel>
+    <title>电影里听日语 · HIBI</title>
+    <link>https://zhouyeyu.com/hibi-podcast/movie-ja/</link>
+    <description>HIBI 旗下日语精听播客栏目。第一季精选岩井俊二《情书》经典生活对话：中文温暖解说、地道日语示范、两轮留白开口练习，支持 Podcasting 2.0 同步字幕与单集互动点读网页。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 09 Dec 2026 23:55:00 +0800</lastBuildDate>
+    <generator>HIBI Movie-JA Podcast Builder v1</generator>
+    <atom:link href="https://zhouyeyu.com/hibi-podcast/movie-ja/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:subtitle>从经典日本电影对话里，听懂一句真正能用的日语。</itunes:subtitle>
+    <itunes:author>HIBI</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>no</itunes:block>
+    <itunes:image href="https://zhouyeyu.com/hibi-podcast/assets/cover-movie-ja-91e924393a14.jpg" />
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>HIBI</itunes:name>
+      <itunes:email>yuzhouyeapp@163.com</itunes:email>
+    </itunes:owner>
+    <image>
+      <url>https://zhouyeyu.com/hibi-podcast/assets/cover-movie-ja-91e924393a14.jpg</url>
+      <title>电影里听日语 · HIBI</title>
+      <link>https://zhouyeyu.com/hibi-podcast/movie-ja/</link>
+    </image>
+    <item>
+      <title>《情书》01｜拿出电影票，怎样自然发出邀请？</title>
+      <guid isPermaLink="false">urn:uuid:7c63a64b-9e77-52b5-a892-214b0c9f7e11</guid>
+      <link>https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/01-love-letter-invitation/</link>
+      <description>从岩井俊二《情书》的电影票邀约对话出发，听懂熟人之间的「一緒に行かない？」与委婉拒绝，学会职场与不太熟关系里更客气的「今度、一緒に映画を見に行きませんか？」，附带两轮 7 秒开口练习与中日双语同步字幕。
+
+核心表达：今度、一緒に映画を見に行きませんか？（下次要不要一起去看电影？）
+同步互动字幕与精听网页：https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/01-love-letter-invitation/</description>
+      <pubDate>Wed, 09 Dec 2026 23:55:00 +0800</pubDate>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/media/movie-ja/01-love-letter-invitation-cd5e838799a990f9.mp3" length="4650092" type="audio/mpeg" />
+      <itunes:duration>194</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zhouyeyu.com/hibi-podcast/assets/cover-movie-ja-91e924393a14.jpg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/01-love-letter-invitation/transcript.vtt" type="text/vtt" language="zh" rel="captions" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/01-love-letter-invitation/transcript.srt" type="application/srt" language="zh" />
+      <content:encoded>&lt;p&gt;从岩井俊二《情书》的电影票邀约对话出发，听懂熟人之间的「一緒に行かない？」与委婉拒绝，学会职场与不太熟关系里更客气的「今度、一緒に映画を見に行きませんか？」，附带两轮 7 秒开口练习与中日双语同步字幕。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;核心表达：&lt;/strong&gt;今度、一緒に映画を見に行きませんか？（下次要不要一起去看电影？）&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/01-love-letter-invitation/"&gt;打开单集互动精听网页（中日同步字幕 / 盲听模式 / 点击跳转）&lt;/a&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;0:00 开场音乐&lt;/li&gt;&lt;li&gt;0:02 开场与初听引导&lt;/li&gt;&lt;li&gt;0:16 电影原声（第一遍）&lt;/li&gt;&lt;li&gt;0:28 对话拆解与客气邀约表达&lt;/li&gt;&lt;li&gt;1:25 电影原声（第二遍回听）&lt;/li&gt;&lt;li&gt;1:35 回听解析与第 1 轮开口练习&lt;/li&gt;&lt;li&gt;2:20 第 1 轮示范与第 2 轮开口练习&lt;/li&gt;&lt;li&gt;2:47 第 2 轮示范与总结收尾&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+    </item>
+  </channel>
+</rss>
