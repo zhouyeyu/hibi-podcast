@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>N5-N4日语慢慢说</title>
+    <description>跟小熊一起，用慢一点的日语听懂日常小故事。每期先听故事，再跟读短句，最后试着自己回答。适合 N5 到 N4 的学习者。每集附日文字幕和跟读页，旁白由 AI 合成。</description>
+    <link>https://zhouyeyu.com/hibi-podcast/slow-ja/</link>
+    <language>ja</language>
+    <itunes:author>HIBI</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:guid>b6d6bf9e-fa75-56da-badb-756c49d44f85</podcast:guid>
+    <atom:link href="https://zhouyeyu.com/hibi-podcast/slow-ja/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://zhouyeyu.com/hibi-podcast/slow-ja/cover.jpg" />
+    <image>
+      <title>N5-N4日语慢慢说</title>
+      <link>https://zhouyeyu.com/hibi-podcast/slow-ja/</link>
+      <url>https://zhouyeyu.com/hibi-podcast/slow-ja/cover.jpg</url>
+    </image>
+    <itunes:owner>
+      <itunes:name>HIBI</itunes:name>
+      <itunes:email>yuzhouyeapp@163.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <item>
+      <title>04 坐公交坐过站了｜バスを降りる場所を過ぎてしまいました</title>
+      <link>https://zhouyeyu.com/hibi-podcast/slow-ja/04/</link>
+      <description>バスを降りる場所を過ぎてしまいました。听完故事，跟着小熊练习。日文字幕与跟读页 https://zhouyeyu.com/hibi-podcast/slow-ja/04/</description>
+      <pubDate>Mon, 14 Dec 2026 22:32:55 +0800</pubDate>
+      <itunes:duration>444</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">d53333aa-fdcb-5822-b9d2-c6aabe2775b6</guid>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/slow-ja/04/slow-4-449c68d5f6b0feac.mp3" length="10645758" type="audio/mpeg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/04/transcript.vtt" type="text/vtt" language="ja" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/04/transcript.srt" type="application/x-subrip" language="ja" />
+    </item>
+    <item>
+      <title>03 在车站拿错了蓝伞｜駅で、青い傘を間違えました</title>
+      <link>https://zhouyeyu.com/hibi-podcast/slow-ja/03/</link>
+      <description>駅で、青い傘を間違えました。听完故事，跟着小熊练习。日文字幕与跟读页 https://zhouyeyu.com/hibi-podcast/slow-ja/03/</description>
+      <pubDate>Mon, 14 Dec 2026 22:32:54 +0800</pubDate>
+      <itunes:duration>358</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">9117a645-06f7-5407-8ff2-a25eeba33ab3</guid>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/slow-ja/03/slow-3-ad5540b42df08a97.mp3" length="8584239" type="audio/mpeg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/03/transcript.vtt" type="text/vtt" language="ja" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/03/transcript.srt" type="application/x-subrip" language="ja" />
+    </item>
+    <item>
+      <title>02 傍晚去面包店，面包卖完了｜夕方のパン屋で、パンが売り切れでした</title>
+      <link>https://zhouyeyu.com/hibi-podcast/slow-ja/02/</link>
+      <description>夕方のパン屋で、パンが売り切れでした。听完故事，跟着小熊练习。日文字幕与跟读页 https://zhouyeyu.com/hibi-podcast/slow-ja/02/</description>
+      <pubDate>Mon, 14 Dec 2026 22:32:53 +0800</pubDate>
+      <itunes:duration>355</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">1ca1d0d6-982d-52bd-9d03-bc7a6f7ed789</guid>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/slow-ja/02/slow-2-9af516aebf490524.mp3" length="8522622" type="audio/mpeg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/02/transcript.vtt" type="text/vtt" language="ja" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/02/transcript.srt" type="application/x-subrip" language="ja" />
+    </item>
+    <item>
+      <title>01 雨天把伞忘在车站｜雨の日、駅で傘を忘れました</title>
+      <link>https://zhouyeyu.com/hibi-podcast/slow-ja/01/</link>
+      <description>雨の日、駅で傘を忘れました。听完故事，跟着小熊练习。日文字幕与跟读页 https://zhouyeyu.com/hibi-podcast/slow-ja/01/</description>
+      <pubDate>Mon, 14 Dec 2026 22:32:52 +0800</pubDate>
+      <itunes:duration>318</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <guid isPermaLink="false">5e3999a2-a327-51cc-80d4-4cfcfe495c14</guid>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/slow-ja/01/slow-1-d79b9c9629b15879.mp3" length="7630383" type="audio/mpeg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/01/transcript.vtt" type="text/vtt" language="ja" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/slow-ja/01/transcript.srt" type="application/x-subrip" language="ja" />
+    </item>
+  </channel>
+</rss>
