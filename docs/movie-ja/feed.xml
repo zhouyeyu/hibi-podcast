@@ -5,7 +5,7 @@
     <link>https://zhouyeyu.com/hibi-podcast/movie-ja/</link>
     <description>HIBI 旗下日语精听播客栏目。第一季精选岩井俊二《情书》经典生活对话：中文温暖解说、地道日语示范、两轮留白开口练习，支持 Podcasting 2.0 同步字幕与单集互动点读网页。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:27:45 +0800</lastBuildDate>
     <generator>HIBI Movie-JA Podcast Builder v1</generator>
     <atom:link href="https://zhouyeyu.com/hibi-podcast/movie-ja/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:subtitle>从经典日本电影对话里，听懂一句真正能用的日语。</itunes:subtitle>
@@ -26,6 +26,26 @@
       <title>电影里听日语 · HIBI</title>
       <link>https://zhouyeyu.com/hibi-podcast/movie-ja/</link>
     </image>
+    <item>
+      <title>《情书》03｜告辞时说“我先走了”：「お先に」与「お先に失礼します」</title>
+      <guid isPermaLink="false">urn:uuid:000ff5f2-5d6f-4812-a640-52b0494281ce</guid>
+      <link>https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/03-love-letter-leaving/</link>
+      <description>聚餐时先走一步，和下班时向同事告辞，日语说法有什么不同？听两遍《情书》原声，跟着小熊练习「じゃあ、お先に」和「お先に失礼します」。含 AI 中日双语讲解、两轮开口练习和同步字幕。
+
+核心表达：お先に失礼します。（我先告辞了。）
+同步互动字幕与精听网页：https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/03-love-letter-leaving/</description>
+      <pubDate>Mon, 14 Dec 2026 22:27:45 +0800</pubDate>
+      <enclosure url="https://zhouyeyu.com/hibi-podcast/media/movie-ja/03-love-letter-leaving-534bbcdedc2b551e.mp3" length="4157612" type="audio/mpeg" />
+      <itunes:duration>173</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zhouyeyu.com/hibi-podcast/assets/cover-movie-ja-91e924393a14.jpg" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/03-love-letter-leaving/transcript.vtt" type="text/vtt" language="zh" rel="captions" />
+      <podcast:transcript url="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/03-love-letter-leaving/transcript.srt" type="application/srt" language="zh" />
+      <content:encoded>&lt;p&gt;聚餐时先走一步，和下班时向同事告辞，日语说法有什么不同？听两遍《情书》原声，跟着小熊练习「じゃあ、お先に」和「お先に失礼します」。含 AI 中日双语讲解、两轮开口练习和同步字幕。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;核心表达：&lt;/strong&gt;お先に失礼します。（我先告辞了。）&lt;/p&gt;&lt;p&gt;&lt;a href="https://zhouyeyu.com/hibi-podcast/movie-ja/episodes/03-love-letter-leaving/"&gt;打开单集互动精听网页（中日同步字幕 / 盲听模式 / 点击跳转）&lt;/a&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;0:00 开场音乐&lt;/li&gt;&lt;li&gt;0:02 开场与初听引导&lt;/li&gt;&lt;li&gt;0:18 电影原声（第一遍）&lt;/li&gt;&lt;li&gt;0:26 听懂「お先に」和「お先に失礼します」&lt;/li&gt;&lt;li&gt;1:21 电影原声（第二遍回听）&lt;/li&gt;&lt;li&gt;1:27 回听解析与第 1 轮开口练习&lt;/li&gt;&lt;li&gt;1:58 第 1 轮示范与第 2 轮开口练习&lt;/li&gt;&lt;li&gt;2:28 第 2 轮示范与总结收尾&lt;/li&gt;&lt;/ol&gt;</content:encoded>
+    </item>
     <item>
       <title>《情书》08｜那个地方已经没有了：「もうない」</title>
       <guid isPermaLink="false">urn:uuid:7d5c2a81-4e93-5b62-b1c4-2a8e6f3d09a8</guid>
