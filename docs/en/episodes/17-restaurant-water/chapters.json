@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Could I have some water?",
+    "start_seconds": 0.0
+  },
+  {
+    "title": "Listen to the exchange",
+    "start_seconds": 22.68
+  },
+  {
+    "title": "Hear how the request works",
+    "start_seconds": 54.19
+  },
+  {
+    "title": "Ask for chopsticks",
+    "start_seconds": 84.37
+  },
+  {
+    "title": "Ask for a side plate",
+    "start_seconds": 113.86
+  },
+  {
+    "title": "Say it with the bears",
+    "start_seconds": 157.0
+  },
+  {
+    "title": "Try it on your own",
+    "start_seconds": 204.11
+  },
+  {
+    "title": "Back at the table",
+    "start_seconds": 244.05
+  }
+]
