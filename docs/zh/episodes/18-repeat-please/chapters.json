@@ -1,0 +1,34 @@
+[
+  {
+    "title": "没听清，请再说一遍",
+    "start_seconds": 0.0
+  },
+  {
+    "title": "先听车站里的对话",
+    "start_seconds": 20.38
+  },
+  {
+    "title": "把一句话分成三块",
+    "start_seconds": 47.53
+  },
+  {
+    "title": "再说一次之后，想听慢点",
+    "start_seconds": 77.01
+  },
+  {
+    "title": "有了猜测，就核对号码",
+    "start_seconds": 108.12
+  },
+  {
+    "title": "跟着开口",
+    "start_seconds": 150.06
+  },
+  {
+    "title": "自己接住下一句话",
+    "start_seconds": 191.71
+  },
+  {
+    "title": "回到车站",
+    "start_seconds": 232.65
+  }
+]
