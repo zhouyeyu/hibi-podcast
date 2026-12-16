@@ -1,0 +1,1 @@
+const audio=document.querySelector("audio");document.addEventListener("click",e=>{const b=e.target.closest("button[data-time]");if(!b)return;audio.currentTime=Number(b.dataset.time);audio.play().catch(()=>{});});
